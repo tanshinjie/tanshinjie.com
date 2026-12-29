@@ -28,7 +28,7 @@ export default function Page() {
               Shin Jie
             </h1>
             <p className="text-base sm:text-lg text-neutral-600 dark:text-neutral-400">
-              software engineer
+              Member of Technical Staff, Manus
             </p>
           </div>
         </div>
@@ -41,7 +41,7 @@ export default function Page() {
             <div className="flex items-start gap-2">
               <span className="text-neutral-500 flex-shrink-0">→</span>
               <span className="flex flex-wrap items-center">
-                Software Engineer (Frontend) @&nbsp;
+                Member of Technical Staff,&nbsp;
                 <Link
                   href="https://manus.im"
                   target="_blank"
